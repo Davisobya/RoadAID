@@ -1,10 +1,15 @@
 {
   "expo": {
     "scheme": "acme",
-    "plugins": [
-      "expo-router"
-    ],
     "name": "RoadAID",
-    "slug": "RoadAID"
+    "slug": "RoadAID",
+    "android": {
+      "config": {
+        "googleMaps": {
+          "apiKey": "AIzaSyDT5-ZGZ6vJke5ctlcc-5ltgg3SPOf8M_g"
+        }
+      },
+      "package": "com.anonymous.RoadAID"
+    }
   }
 }
